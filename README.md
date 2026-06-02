@@ -1,4 +1,5 @@
-## Hi there 👋
+##👋 Hi, I'm Pranit
+I'm learning how to use GitHub - this is part of my 7 days of Github journey!
 
 <!--
 **Spidermanpro1710/Spidermanpro1710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
